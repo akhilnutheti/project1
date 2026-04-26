@@ -1,0 +1,5 @@
+service:
+  name: karolium-amqp-services
+  type: ClusterIP
+  port: 8085
+  targetPort: 8085
