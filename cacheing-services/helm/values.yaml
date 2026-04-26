@@ -1,0 +1,5 @@
+service:
+  name: karolium-cacheing-services
+  type: ClusterIP
+  port: 8081
+  targetPort: 8081
