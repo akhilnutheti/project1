@@ -1,0 +1,5 @@
+service:
+  name: karolium-data-services
+  type: ClusterIP
+  port: 8082
+  targetPort: 8082
